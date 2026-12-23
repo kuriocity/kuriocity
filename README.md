@@ -74,7 +74,7 @@ I work across the engineering lifecycle: shaping architecture, building services
 ### Data & messaging
 <div align="left">
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch,kafka&perline=8" alt="PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka" />
-  <img src="https://img.shields.io/badge/Google_Pub%2FSub-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Pub/Sub" />
+  <img src="https://img.shields.io/badge/Google_Pub%2FSub-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Pub/Sub" />
 </div>
 
 ### Cloud & infrastructure
@@ -97,13 +97,6 @@ I use AI-assisted development tools such as **Claude Code** to accelerate implem
 
 GraphRAG, evaluation-driven AI development, agent architectures, and practical patterns for building reliable AI-native products.
 
-## Connect
-
-<div align="center">
-  <a href="https://linkedin.com/in/kuriocity"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="https://leetcode.com/kuriocity/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
-  <a href="https://www.hackerrank.com/Kuriocity"><img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank profile" /></a>
-</div>
 
 ---
 
