@@ -41,25 +41,50 @@ My work spans the full path from data ingestion and orchestration to APIs, obser
 | **Payments & wallets** | Built backend services for wallet flows and payment integrations. |
 | **Observability** | Implemented event tracing and centralized logging across microservices. |
 
-## Technology
+## Languages & technology
 
-**Languages**  
-TypeScript · JavaScript · Python · Java
+### Languages
 
-**Backend & APIs**  
-Node.js · NestJS · Express
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java&perline=8" alt="TypeScript, JavaScript, Python, Java" />
+</div>
 
-**AI & Data**  
-LLM applications · RAG · LangChain · Qdrant · Embeddings
+### Backend & frameworks
 
-**Databases & Messaging**  
-PostgreSQL · MongoDB · Redis · Elasticsearch · Kafka · Pub/Sub
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,react&perline=8" alt="Node.js, NestJS, Express, React" />
+</div>
 
-**Cloud & Platform**  
-Google Cloud · Azure · Docker · Celery
+### AI & data
 
-**Observability**  
-OpenTelemetry · SigNoz · ELK
+<div align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge" alt="Retrieval augmented generation" />
+  <img src="https://img.shields.io/badge/Embeddings-546E7A?style=for-the-badge" alt="Embeddings" />
+</div>
+
+### Databases & messaging
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch,kafka&perline=8" alt="PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka" />
+  <img src="https://img.shields.io/badge/Google_Pub%2FSub-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Pub/Sub" />
+</div>
+
+### Cloud & platform
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=gcp,azure,docker&perline=8" alt="Google Cloud, Azure, Docker" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
+</div>
+
+### Observability
+
+<div align="left">
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/SigNoz-6E56CF?style=for-the-badge" alt="SigNoz" />
+  <img src="https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white" alt="ELK Stack" />
+</div>
 
 ## Current interests
 
