@@ -74,7 +74,7 @@ I work across the engineering lifecycle: shaping architecture, building services
 ### Data & messaging
 <div align="left">
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch,kafka&perline=8" alt="PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka" />
-  <img src="https://img.shields.io/badge/Google_Pub%2FSub-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Pub/Sub" />
+  <img src="https://img.shields.io/badge/Pub%2FSub-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Pub/Sub" />
 </div>
 
 ### Cloud & infrastructure
