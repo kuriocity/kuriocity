@@ -1,110 +1,107 @@
-# Hi, I'm Abhishek Pawar 👋
+<!-- GitHub profile README for @kuriocity -->
 
-> Senior Backend Engineer with 8+ years of experience building scalable, high-throughput systems and real-world transaction platforms.
+<div align="center">
 
----
+# Abhishek Pawar
 
-## 💼 Experience & Impact
+### Senior AI Engineer · Full-Stack & Distributed Systems
 
-* Designed and built **wallet-to-wallet transaction systems** with OTP-based security, reducing fraud and unbilled flows significantly
-* Architected **high-concurrency backend services** handling large transaction volumes with strong consistency guarantees
-* Built **event tracing & observability systems** across microservices for debugging, monitoring, and analytics
-* Developed **config-driven LLM workflows** (RAG, embeddings, crawlers, ingestion pipelines) powering production use cases
-* Worked on **end-to-end system design** — APIs, data modeling, performance optimization, and production deployments
+**8+ years building software systems — now focused on production AI.**
 
----
+I design and build intelligent applications, scalable services, and the platforms that connect them.
 
-## 🧠 Core Strengths
+<a href="https://linkedin.com/in/kuriocity"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/kuriocity/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://www.hackerrank.com/Kuriocity"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
 
-* Backend Architecture & System Design
-* Concurrency, Scaling & Performance Optimization
-* Distributed Systems & Data Flow Design
-* Database Design (SQL + NoSQL)
-* Debugging complex production issues
+</div>
 
 ---
 
-## 🛠 Tech Stack
+## About
 
-**Languages:** JavaScript, TypeScript
+I'm a Senior AI Engineer with 8+ years of software engineering experience across **AI/LLM applications, backend platforms, full-stack product development, and distributed systems**.
 
-**Backend:** Node.js, Express
+I work across the engineering lifecycle: shaping architecture, building services and user-facing experiences, integrating systems, and making workloads observable and reliable in production. My focus is turning emerging AI capabilities into useful, maintainable software.
 
-**Databases:** MySQL, MongoDB, Redis
+## Engineering focus
 
-**Systems:** Caching, Queues, Rate Limiting, Event-driven architecture
+- **Applied AI:** LLM applications, RAG, retrieval pipelines, embeddings, semantic and hybrid search, and reranking.
+- **Agentic systems:** Tool use, function calling, multi-step orchestration, structured outputs, and Model Context Protocol (MCP).
+- **AI quality & operations:** Prompt design, LLM/RAG evaluation, tracing, guardrails, and production monitoring.
+- **Backend & distributed systems:** API design, microservices, event-driven architecture, asynchronous workflows, caching, and reliability.
+- **Full-stack engineering:** Building product experiences and connecting frontend applications to robust backend services.
+- **Systems integration:** Connecting AI platforms and enterprise systems through APIs, events, and workflow automation.
 
-**Frontend (working knowledge):** React
+## Selected engineering work
 
-**Tools:** Git, Docker, VS Code
+| Area | Work |
+|---|---|
+| **LLM platforms** | Built configurable LLM workflows combining retrieval, embeddings, and prompt orchestration. |
+| **AI data systems** | Developed crawling, ingestion, and semantic retrieval pipelines for knowledge discovery. |
+| **Distributed workflows** | Architected asynchronous task-processing systems with orchestration and end-to-end observability. |
+| **Payments & wallets** | Built backend services and integrations for payment and wallet workflows. |
+| **Observability** | Implemented event tracing and centralized logging across microservices. |
+| **Enterprise integrations** | Built service integrations connecting AI workflows with enterprise platforms and APIs. |
+
+## Technology
+
+### Languages
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java&perline=8" alt="TypeScript, JavaScript, Python, Java" />
+</div>
+
+### Backend & full-stack
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,react&perline=8" alt="Node.js, NestJS, Express, FastAPI, React" />
+</div>
+
+### AI engineering
+<div align="left">
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/GraphRAG-167D9A?style=for-the-badge" alt="GraphRAG" />
+  <img src="https://img.shields.io/badge/AI_Agents-7B61FF?style=for-the-badge" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Vector_&_Hybrid_Search-526D82?style=for-the-badge" alt="Vector and hybrid search" />
+  <img src="https://img.shields.io/badge/LLM_&_RAG_Evaluation-E67E22?style=for-the-badge" alt="LLM and RAG evaluation" />
+  <img src="https://img.shields.io/badge/Guardrails-00897B?style=for-the-badge" alt="Guardrails" />
+  <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" alt="Model Context Protocol" />
+</div>
+
+### Data & messaging
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch,kafka&perline=8" alt="PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka" />
+  <img src="https://img.shields.io/badge/Pub%2FSub-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Pub/Sub" />
+</div>
+
+### Cloud & infrastructure
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker&perline=8" alt="AWS, Google Cloud, Azure, Docker" />
+</div>
+
+### Observability
+<div align="left">
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/SigNoz-6E56CF?style=for-the-badge" alt="SigNoz" />
+  <img src="https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white" alt="ELK Stack" />
+</div>
+
+## How I build
+
+I use AI-assisted development tools such as **Claude Code** to accelerate implementation, explore codebases, and work through engineering problems. I value sound architecture, clear trade-offs, maintainable code, and production feedback over tools or frameworks for their own sake.
+
+## Exploring
+
+GraphRAG, evaluation-driven AI development, agent architectures, and practical patterns for building reliable AI-native products.
+
 
 ---
 
-## 🚀 Notable Systems
+<div align="center">
 
-* **Wallet Infrastructure:** Multi-entity balance tracking with dynamic ownership of outstanding amounts
-* **Tracing Platform:** Cross-service event tracking with filtering & observability dashboard
-* **LLM Pipelines:** Autonomous crawling + ingestion + RAG-based query systems
+*Curious by nature. Engineer by practice.*
 
----
-
-## 📈 Engineering Mindset
-
-* Focus on **writing systems that scale, not just code that works**
-* Prefer **data-driven debugging over guesswork**
-* Strong emphasis on **clean architecture & long-term maintainability**
-
----
-
-## 🎯 Currently
-
-* Deepening expertise in **distributed systems & large-scale system design**
-* Exploring **high-performance backend patterns & infra design**
-
-## Connect with me:
-
-[<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="Leetcode" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/leetcode.svg" />][leetcode]
-[<img align="left" alt="Hackerrank" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/hackerrank.svg" />][hackerrank]
-
-
-<br />
-
-### Languages and Tools:
-
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-
-<br />
-<br />
-
----
-
-[linkedin]: https://linkedin.com/in/kuriocity
-[leetcode]: https://leetcode.com/kuriocity/
-[hackerrank]: https://www.hackerrank.com/Kuriocity
-
-<!--
-**kuriocity/kuriocity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
