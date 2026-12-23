@@ -11,7 +11,9 @@
 
 Building practical AI systems and reliable backend infrastructure.
 
-[LinkedIn](https://linkedin.com/in/kuriocity) · [LeetCode](https://leetcode.com/kuriocity/) · [HackerRank](https://www.hackerrank.com/Kuriocity)
+<a href="https://linkedin.com/in/kuriocity"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/kuriocity/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://www.hackerrank.com/Kuriocity"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
 
 </div>
 
@@ -25,11 +27,11 @@ My work spans the full path from data ingestion and orchestration to APIs, obser
 
 ## What I work on
 
-- **Applied AI:** LLM workflows, retrieval-augmented generation (RAG), embeddings, prompt orchestration, and semantic search.
+- **Applied AI:** LLM applications, RAG, GraphRAG, embeddings, semantic and hybrid search, and reranking.
+- **AI agents:** Agentic workflows, tool/function calling, multi-step orchestration, structured outputs, and MCP integrations.
+- **LLM quality:** Prompt engineering, LLM evaluation, RAG evaluation, tracing, guardrails, and production monitoring.
 - **Backend engineering:** APIs, service architecture, asynchronous processing, and transaction-oriented systems.
 - **Distributed systems:** Event-driven workflows, queues, caching, reliability, and performance.
-- **Data & observability:** Ingestion pipelines, tracing, structured logging, and production monitoring.
-- **Integration engineering:** Connecting AI capabilities with business applications and existing platforms.
 
 ## Selected engineering work
 
@@ -52,16 +54,26 @@ My work spans the full path from data ingestion and orchestration to APIs, obser
 ### Backend & frameworks
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,react&perline=8" alt="Node.js, NestJS, Express, React" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,react&perline=8" alt="Node.js, NestJS, Express, FastAPI, React" />
 </div>
 
-### AI & data
+### AI engineering
 
 <div align="left">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" alt="Large language models" />
   <img src="https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge" alt="Retrieval augmented generation" />
+  <img src="https://img.shields.io/badge/GraphRAG-167D9A?style=for-the-badge" alt="GraphRAG" />
+  <img src="https://img.shields.io/badge/AI_Agents-7B61FF?style=for-the-badge" alt="AI agents" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
   <img src="https://img.shields.io/badge/Embeddings-546E7A?style=for-the-badge" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/Vector_Search-526D82?style=for-the-badge" alt="Vector search" />
+  <img src="https://img.shields.io/badge/Hybrid_Search-526D82?style=for-the-badge" alt="Hybrid search" />
+  <img src="https://img.shields.io/badge/LLM_Evaluation-E67E22?style=for-the-badge" alt="LLM evaluation" />
+  <img src="https://img.shields.io/badge/RAG_Evaluation-E67E22?style=for-the-badge" alt="RAG evaluation" />
+  <img src="https://img.shields.io/badge/Guardrails-00897B?style=for-the-badge" alt="AI guardrails" />
+  <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" alt="Model Context Protocol" />
 </div>
 
 ### Databases & messaging
@@ -74,8 +86,7 @@ My work spans the full path from data ingestion and orchestration to APIs, obser
 ### Cloud & platform
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=gcp,azure,docker&perline=8" alt="Google Cloud, Azure, Docker" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker&perline=8" alt="AWS, Google Cloud, Azure, Docker" />
 </div>
 
 ### Observability
@@ -89,14 +100,16 @@ My work spans the full path from data ingestion and orchestration to APIs, obser
 ## Current interests
 
 - Building production-ready AI agents and LLM-powered applications.
-- Designing scalable distributed systems and asynchronous architectures.
-- Improving reliability, observability, and developer experience.
+- Exploring GraphRAG, evaluation-driven development, and reliable agent architectures.
+- Designing scalable distributed systems and improving production observability.
 
 ## Connect
 
-- [LinkedIn](https://linkedin.com/in/kuriocity)
-- [LeetCode](https://leetcode.com/kuriocity/)
-- [HackerRank](https://www.hackerrank.com/Kuriocity)
+<div align="center">
+  <a href="https://linkedin.com/in/kuriocity"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://leetcode.com/kuriocity/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
+  <a href="https://www.hackerrank.com/Kuriocity"><img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank profile" /></a>
+</div>
 
 ---
 
